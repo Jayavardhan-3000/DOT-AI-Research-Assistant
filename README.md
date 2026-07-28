@@ -157,10 +157,3 @@ The mobile version runs the same Flask backend deployed on [Render](https://rend
 
 ---
 
-## License
-
-MIT
-
----
-
-*Built by Jayavardhan — Raghu Engineering College*
